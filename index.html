@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sayali Chougule — Full-Stack Web Developer building modern, responsive web experiences with Java, Spring Boot, Angular and JavaScript.">
+  <meta name="theme-color" content="#090b18">
+  <title>Sayali Chougule | Full-Stack Web Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b18;--panel:#11152a;--panel2:#151a33;--text:#f5f6ff;--muted:#a4aac5;--purple:#9b78ff;--blue:#62a8ff;--line:rgba(180,190,255,.13);--glow:rgba(137,105,255,.22)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:radial-gradient(ellipse at 75% 0%,rgba(78,64,157,.2),transparent 34%),radial-gradient(ellipse at 5% 38%,rgba(33,95,161,.12),transparent 28%),var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1120px,calc(100% - 44px));margin:auto}.nav{position:sticky;top:0;z-index:20;background:rgba(9,11,24,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}.nav-inner{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font:700 1.18rem "Space Grotesk";letter-spacing:-.04em}.brand span{color:var(--purple)}.nav-links{display:flex;gap:28px;color:var(--muted);font-size:.9rem}.nav-links a:hover{color:white}.menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 11px}
+    .hero{min-height:690px;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:55px;padding:86px 0 100px;position:relative}.eyebrow{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(155,120,255,.32);background:rgba(155,120,255,.09);color:#c8b8ff;padding:8px 13px;border-radius:30px;font-size:.82rem}.dot{width:7px;height:7px;background:#71e2a8;border-radius:50%;box-shadow:0 0 12px #71e2a8}.hero h1{font:700 clamp(3rem,6.6vw,5.7rem)/1.04 "Space Grotesk";letter-spacing:-.065em;margin:25px 0 18px}.gradient{background:linear-gradient(100deg,#c3aaff 5%,#8b9dff 55%,#6dcaff);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);font-size:1.08rem;max-width:590px;margin:0 0 30px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:12px;font-weight:700;font-size:.92rem;transition:.25s;border:1px solid var(--line)}.btn-primary{background:linear-gradient(110deg,#8965ef,#557de9);box-shadow:0 10px 35px rgba(106,94,231,.25);border:0}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 35px var(--glow)}.btn-ghost{background:rgba(255,255,255,.025)}.hero-meta{display:flex;gap:28px;margin-top:42px;color:var(--muted);font-size:.83rem}.hero-meta strong{display:block;color:white;font:600 1.15rem "Space Grotesk"}
+    .visual{height:440px;position:relative;display:grid;place-items:center}.orb{position:absolute;width:330px;height:330px;border-radius:50%;background:radial-gradient(circle at 30% 25%,rgba(174,145,255,.75),rgba(102,91,221,.2) 40%,rgba(48,115,202,.08) 68%,transparent 72%);filter:blur(2px);animation:float 7s ease-in-out infinite}.orbit{position:absolute;width:390px;height:390px;border:1px solid rgba(157,142,255,.22);border-radius:50%;transform:rotate(-25deg) scaleY(.55);animation:spin 22s linear infinite}.orbit:after{content:"";position:absolute;top:10%;left:13%;width:10px;height:10px;border-radius:50%;background:#9e8aff;box-shadow:0 0 22px #9e8aff}.code-card{position:relative;width:min(360px,100%);padding:22px;border-radius:20px;border:1px solid rgba(194,184,255,.2);background:linear-gradient(145deg,rgba(26,31,62,.94),rgba(13,17,36,.94));box-shadow:0 30px 90px rgba(0,0,0,.4),0 0 70px rgba(121,98,255,.13);transform:rotate(3deg);animation:float 6s ease-in-out infinite}.card-top{display:flex;gap:7px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:17px}.window-dot{width:8px;height:8px;border-radius:50%;background:#fa7c9c}.window-dot:nth-child(2){background:#f4c46e}.window-dot:nth-child(3){background:#6bd6a2}.file{margin-left:auto;color:#838ba9;font-size:.72rem}.code-line{font:500 .84rem/2 "Space Grotesk";white-space:nowrap}.ln{color:#5e6688;display:inline-block;width:25px}.pink{color:#ed9ad1}.cyan{color:#7dd9f5}.green{color:#a5e5ae}.yellow{color:#f0d28a}.cursor{display:inline-block;width:7px;height:15px;background:#b8a2ff;vertical-align:middle;animation:blink 1s steps(2) infinite}
+    section{padding:95px 0}.section-head{max-width:650px;margin-bottom:42px}.kicker{color:#ad96ff;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:700}.section-head h2{font:700 clamp(2.2rem,4vw,3.2rem)/1.1 "Space Grotesk";letter-spacing:-.05em;margin:12px 0}.section-head p{color:var(--muted);margin:0}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}.glass{background:linear-gradient(145deg,rgba(24,29,57,.82),rgba(15,19,39,.82));border:1px solid var(--line);border-radius:20px;padding:28px}.glass p{color:var(--muted);margin:0}.about-note{display:flex;gap:15px;align-items:flex-start;margin-top:22px}.icon-box{width:42px;height:42px;flex:none;border-radius:12px;background:rgba(143,116,255,.14);display:grid;place-items:center;color:#c3b1ff;font-size:1.2rem}.about-note strong{display:block;margin-bottom:3px}.about-note span{font-size:.88rem;color:var(--muted)}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill{padding:21px;border:1px solid var(--line);background:rgba(20,25,49,.68);border-radius:16px;transition:.25s}.skill:hover,.project:hover{transform:translateY(-5px);border-color:rgba(155,120,255,.45);box-shadow:0 18px 45px rgba(0,0,0,.2)}.skill .symbol{font:700 1.3rem "Space Grotesk";color:#b8a4ff}.skill h3{font:600 1rem "Space Grotesk";margin:12px 0 5px}.skill p{font-size:.82rem;color:var(--muted);margin:0}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.project{overflow:hidden;border:1px solid var(--line);background:rgba(18,23,45,.8);border-radius:19px;transition:.25s}.project-art{height:195px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#172e35,#425b43 55%,#9ca16d)}.project-art.ai{background:linear-gradient(135deg,#181b46,#373d82 58%,#7d68bb)}.project-art.web{background:linear-gradient(135deg,#252348,#344f8a 55%,#56a5ba)}.mock-window{width:75%;height:135px;border-radius:10px;background:rgba(9,12,25,.82);border:1px solid rgba(255,255,255,.25);padding:12px;box-shadow:0 18px 35px #080a1680;transform:rotate(-4deg)}.mock-bar{height:8px;width:45%;background:#a7d2a1;border-radius:10px;margin-bottom:12px}.mock-row{display:flex;gap:7px;height:70px}.mock-row i{display:block;flex:1;border-radius:5px;background:linear-gradient(145deg,#8aa67b,#304c40)}.ai .mock-bar{background:#bca9ff}.ai .mock-row i{background:linear-gradient(145deg,#766bd0,#27305e)}.web .mock-bar{background:#8ec9ef}.web .mock-row i{background:linear-gradient(145deg,#6595cb,#25375e)}.project-body{padding:23px}.project-body h3{font:600 1.25rem "Space Grotesk";margin:0 0 8px}.project-body p{color:var(--muted);font-size:.9rem;margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:.72rem;color:#c4b9ff;background:rgba(148,119,255,.12);border:1px solid rgba(148,119,255,.17);padding:5px 9px;border-radius:20px}.project-link{display:inline-block;color:#c1adff;font-size:.85rem;font-weight:700;margin-top:18px}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.step{border-top:1px solid rgba(164,145,255,.4);padding-top:17px}.step b{font:700 1.8rem "Space Grotesk";color:#9c84ff}.step h3{font:600 1rem "Space Grotesk";margin:9px 0 5px}.step p{color:var(--muted);font-size:.85rem;margin:0}
+    .contact-box{padding:48px;border:1px solid rgba(161,137,255,.25);border-radius:24px;background:radial-gradient(ellipse at 85% 0%,rgba(119,91,221,.22),transparent 40%),linear-gradient(135deg,#171b39,#10152b);display:flex;align-items:center;justify-content:space-between;gap:30px}.contact-box h2{font:700 clamp(2rem,4vw,3rem)/1.1 "Space Grotesk";letter-spacing:-.05em;margin:10px 0}.contact-box p{color:var(--muted);margin:0}.contact-actions{display:flex;gap:12px;flex-wrap:wrap}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:#838ba9;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.socials{display:flex;gap:18px}.socials a:hover{color:#c1adff}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}@keyframes spin{to{transform:rotate(335deg) scaleY(.55)}}@keyframes blink{50%{opacity:0}}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:10px;padding:75px 0}.visual{height:370px}.skills-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}.contact-box{align-items:flex-start;flex-direction:column}}
+    @media(max-width:600px){.container{width:min(100% - 32px,1120px)}.nav-inner{height:66px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px;background:#101329;border-bottom:1px solid var(--line);flex-direction:column;gap:16px}.nav-links.open{display:flex}.hero{padding:60px 0 55px;min-height:auto}.hero h1{font-size:3.25rem}.hero-meta{gap:18px}.visual{height:330px}.orb{width:260px;height:260px}.orbit{width:310px;height:310px}.code-card{max-width:320px;padding:17px}.code-line{font-size:.75rem}section{padding:70px 0}.about-grid,.projects{grid-template-columns:1fr}.skills-grid{gap:10px}.skill{padding:16px}.contact-box{padding:28px}.process-grid{gap:22px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <header class="nav"><div class="container nav-inner">
+    <a class="brand" href="#home">sayali<span>.</span>dev</a>
+    <button class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <div class="container hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span> Open to freelance opportunities</div>
+        <h1>Hi, I'm Sayali.<br><span class="gradient">I build for the web.</span></h1>
+        <p>I'm a Full-Stack Web Developer focused on building responsive, user-friendly websites and practical web applications with thoughtful design and reliable code.</p>
+        <div class="actions"><a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-ghost" href="#contact">Let's talk</a></div>
+        <div class="hero-meta"><div><strong>Full-Stack</strong>Development</div><div><strong>Java + Angular</strong>Core stack</div><div><strong>Web-first</strong>Problem solving</div></div>
+      </div>
+      <div class="visual" aria-label="Decorative animated code illustration"><div class="orb"></div><div class="orbit"></div>
+        <div class="code-card"><div class="card-top"><i class="window-dot"></i><i class="window-dot"></i><i class="window-dot"></i><span class="file">sayali.dev / portfolio.js</span></div>
+          <div class="code-line"><span class="ln">01</span><span class="pink">const</span> developer = {</div>
+          <div class="code-line"><span class="ln">02</span>&nbsp; name: <span class="green">'Sayali Chougule'</span>,</div>
+          <div class="code-line"><span class="ln">03</span>&nbsp; role: <span class="green">'Full-Stack Developer'</span>,</div>
+          <div class="code-line"><span class="ln">04</span>&nbsp; stack: [<span class="yellow">'Java'</span>, <span class="yellow">'Angular'</span>],</div>
+          <div class="code-line"><span class="ln">05</span>&nbsp; passion: <span class="cyan">'Building useful things'</span></div>
+          <div class="code-line"><span class="ln">06</span>}; <span class="cursor"></span></div>
+        </div>
+      </div>
+    </div>
+    <section id="about"><div class="container">
+      <div class="section-head reveal"><span class="kicker">A little about me</span><h2>Code with purpose.<br><span class="gradient">Design with care.</span></h2><p>I enjoy turning ideas into clean, useful digital experiences — from polished interfaces to the backend logic that powers them.</p></div>
+      <div class="about-grid">
+        <div class="glass reveal"><p>I'm Sayali Chougule, a developer with a foundation in computer applications and hands-on learning across full-stack development and data science. I work with Java, Spring Boot, Angular and MySQL, and enjoy building applications that solve real problems.</p><p style="margin-top:15px">I care about responsive layouts, understandable code, smooth user experiences and clear communication throughout a project.</p></div>
+        <div class="glass reveal">
+          <div class="about-note"><div class="icon-box">⌘</div><div><strong>Frontend + Backend</strong><span>From responsive interfaces to APIs and database integration.</span></div></div>
+          <div class="about-note"><div class="icon-box">✦</div><div><strong>Practical problem solving</strong><span>Building around real requirements, not just visual effects.</span></div></div>
+          <div class="about-note"><div class="icon-box">↗</div><div><strong>Collaborative workflow</strong><span>Open communication, iteration and attention to detail.</span></div></div>
+        </div>
+      </div>
+    </div></section>
+    <section id="skills"><div class="container">
+      <div class="section-head reveal"><span class="kicker">My toolkit</span><h2>Skills & technologies</h2><p>Tools and technologies I've studied and used in projects. I keep learning and improving with every build.</p></div>
+      <div class="skills-grid">
+        <article class="skill reveal"><div class="symbol">01 / UI</div><h3>Frontend</h3><p>HTML5 · CSS3 · JavaScript · Angular · Bootstrap · Responsive Design</p></article>
+        <article class="skill reveal"><div class="symbol">02 / API</div><h3>Backend</h3><p>Java · Spring Boot · Hibernate · REST APIs · MVC · Maven</p></article>
+        <article class="skill reveal"><div class="symbol">03 / DB</div><h3>Database</h3><p>MySQL · SQL · Relational Data · Database Integration</p></article>
+        <article class="skill reveal"><div class="symbol">04 / TOOLS</div><h3>Tools & workflow</h3><p>Git · GitHub · Postman · Eclipse · VS Code · Agile</p></article>
+        <article class="skill reveal"><div class="symbol">05 / DATA</div><h3>Data & AI</h3><p>Python · Data Analysis · EDA · Machine Learning · Power BI</p></article>
+        <article class="skill reveal"><div class="symbol">06 / BUILD</div><h3>Development</h3><p>Authentication · CRUD · API integration · Debugging</p></article>
+        <article class="skill reveal"><div class="symbol">07 / DESIGN</div><h3>Web design</h3><p>Clean layouts · Visual hierarchy · Mobile-first thinking</p></article>
+        <article class="skill reveal"><div class="symbol">08 / TEAM</div><h3>Professional skills</h3><p>Communication · Problem solving · Continuous learning</p></article>
+      </div>
+    </div></section>
+    <section id="projects"><div class="container">
+      <div class="section-head reveal"><span class="kicker">Selected work</span><h2>Projects I've worked on</h2><p>A selection of practical projects across e-commerce and AI. Project details can be expanded with live demos and repository links.</p></div>
+      <div class="projects">
+        <article class="project reveal"><div class="project-art"><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><i></i><i></i><i></i></div></div></div><div class="project-body"><h3>Enerveda Life</h3><p>A natural-products e-commerce website concept focused on clean presentation, product discovery and a smooth shopping experience. Built with an Angular frontend, Spring Boot backend and MySQL.</p><div class="tags"><span class="tag">Angular</span><span class="tag">Spring Boot</span><span class="tag">MySQL</span><span class="tag">JWT</span></div><a class="project-link" href="https://github.com/Sayalichougule20" target="_blank" rel="noopener">View GitHub profile ↗</a></div></article>
+        <article class="project reveal"><div class="project-art ai"><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><i></i><i></i><i></i></div></div></div><div class="project-body"><h3>EmotiCare AI</h3><p>An AI-based mental health companion prototype that explores emotion detection from text using NLP, with a simple web interface to make interaction approachable.</p><div class="tags"><span class="tag">Python</span><span class="tag">NLP / BERT</span><span class="tag">Streamlit</span><span class="tag">MongoDB</span></div><a class="project-link" href="https://github.com/Sayalichougule20/AI-MH-Companion" target="_blank" rel="noopener">View project repository ↗</a></div></article>
+        <article class="project reveal"><div class="project-art web"><div class="mock-window"><div class="mock-bar"></div><div class="mock-row"><i></i><i></i><i></i></div></div></div><div class="project-body"><h3>Heart Disease Prediction</h3><p>A data science project exploring health dataset preparation, exploratory analysis and machine-learning-based prediction as part of data science training.</p><div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Machine Learning</span><span class="tag">EDA</span></div><span class="project-link">Academic / training project</span></div></article>
+        <article class="project reveal"><div class="project-art" style="background:linear-gradient(135deg,#34263d,#76507d 55%,#c28e9d)"><div class="mock-window"><div class="mock-bar" style="background:#e9b6ca"></div><div class="mock-row"><i style="background:linear-gradient(145deg,#d99ab5,#704d75)"></i><i style="background:linear-gradient(145deg,#d8b1b9,#76526d)"></i><i style="background:linear-gradient(145deg,#d99ab5,#704d75)"></i></div></div></div><div class="project-body"><h3>Breast Cancer Analysis</h3><p>A machine-learning training project involving data cleaning, exploratory data analysis and predictive modelling on a breast cancer dataset.</p><div class="tags"><span class="tag">Python</span><span class="tag">Data Cleaning</span><span class="tag">ML</span><span class="tag">Analysis</span></div><span class="project-link">Academic / training project</span></div></article>
+      </div>
+    </div></section>
+    <section><div class="container">
+      <div class="section-head reveal"><span class="kicker">How I work</span><h2>A clear process, from idea to launch.</h2></div>
+      <div class="process-grid">
+        <div class="step reveal"><b>01</b><h3>Understand</h3><p>Discuss your goals, audience, features and expectations.</p></div>
+        <div class="step reveal"><b>02</b><h3>Plan & design</h3><p>Map the structure and create a clean, user-friendly direction.</p></div>
+        <div class="step reveal"><b>03</b><h3>Build</h3><p>Develop responsive pages and functionality with care.</p></div>
+        <div class="step reveal"><b>04</b><h3>Refine</h3><p>Test, polish and prepare the work for handover.</p></div>
+      </div>
+    </div></section>
+    <section id="contact"><div class="container"><div class="contact-box reveal">
+      <div><span class="kicker">Have a project in mind?</span><h2>Let's build something<br><span class="gradient">great together.</span></h2><p>Tell me what you're working on. I'd love to hear about your idea.</p></div>
+      <div class="contact-actions"><a class="btn btn-primary" href="mailto:YOUR_EMAIL@example.com?subject=Freelance%20project%20inquiry">Email me ↗</a><a class="btn btn-ghost" href="https://www.linkedin.com/in/sayali-chougule/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+    </div></div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> Sayali Chougule. Built with care.</span><div class="socials"><a href="https://github.com/Sayalichougule20" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/sayali-chougule/" target="_blank" rel="noopener">LinkedIn</a><a href="#home">Back to top ↑</a></div></div></footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuButton = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('.nav-links');
+    menuButton.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? '✕' : '☰';
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
